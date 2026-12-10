@@ -87,8 +87,9 @@ class AmanHammad:
   <img src="https://img.shields.io/badge/Google_Gemini-E3513B?style=flat-square&labelColor=161012&logo=googlegemini&logoColor=F8F5EC" alt="Google Gemini" />
   <img src="https://img.shields.io/badge/PyTorch-E3513B?style=flat-square&labelColor=161012&logo=pytorch&logoColor=F8F5EC" alt="PyTorch" />
   <img src="https://img.shields.io/badge/HuggingFace-E3513B?style=flat-square&labelColor=161012&logo=huggingface&logoColor=F8F5EC" alt="HuggingFace" />
-  <br/><br/>
+</p>
 
+<p align="center">
   <b>Frontend &amp; Full-Stack</b><br/>
   <img src="https://img.shields.io/badge/TypeScript-E2725B?style=flat-square&labelColor=161012&logo=typescript&logoColor=F8F5EC" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Next.js-E2725B?style=flat-square&labelColor=161012&logo=nextdotjs&logoColor=F8F5EC" alt="Next.js" />
@@ -97,8 +98,9 @@ class AmanHammad:
   <img src="https://img.shields.io/badge/Tailwind_CSS-E2725B?style=flat-square&labelColor=161012&logo=tailwindcss&logoColor=F8F5EC" alt="Tailwind CSS" />
   <img src="https://img.shields.io/badge/Astro-E2725B?style=flat-square&labelColor=161012&logo=astro&logoColor=F8F5EC" alt="Astro" />
   <img src="https://img.shields.io/badge/Node.js-E2725B?style=flat-square&labelColor=161012&logo=nodedotjs&logoColor=F8F5EC" alt="Node.js" />
-  <br/><br/>
+</p>
 
+<p align="center">
   <b>Backend, Security &amp; Agent Governance</b><br/>
   <img src="https://img.shields.io/badge/FastAPI-7F1734?style=flat-square&labelColor=161012&logo=fastapi&logoColor=F8F5EC" alt="FastAPI" />
   <img src="https://img.shields.io/badge/SQLAlchemy-7F1734?style=flat-square&labelColor=161012&logo=sqlalchemy&logoColor=F8F5EC" alt="SQLAlchemy" />
@@ -106,8 +108,9 @@ class AmanHammad:
   <img src="https://img.shields.io/badge/HashiCorp_Vault-7F1734?style=flat-square&labelColor=161012&logo=vault&logoColor=F8F5EC" alt="HashiCorp Vault" />
   <img src="https://img.shields.io/badge/Open_Policy_Agent_(OPA)-7F1734?style=flat-square&labelColor=161012&logo=openpolicyagent&logoColor=F8F5EC" alt="OPA" />
   <img src="https://img.shields.io/badge/OWASP_LLM_Security-7F1734?style=flat-square&labelColor=161012&logo=owasp&logoColor=F8F5EC" alt="OWASP LLM Security" />
-  <br/><br/>
+</p>
 
+<p align="center">
   <b>Databases, Testing &amp; Infrastructure</b><br/>
   <img src="https://img.shields.io/badge/PostgreSQL-2B1E22?style=flat-square&labelColor=161012&logo=postgresql&logoColor=EFE6D2" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/Supabase-2B1E22?style=flat-square&labelColor=161012&logo=supabase&logoColor=EFE6D2" alt="Supabase" />

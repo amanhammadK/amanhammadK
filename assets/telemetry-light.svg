@@ -10,7 +10,7 @@
   <line x1="36" y1="58" x2="424" y2="58" stroke="#d9cfbd" stroke-width="1"/>
 
   <!-- 2x2 Metric Grid -->
-  <text x="36" y="102" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#e3513b">4,102</text>
+  <text x="36" y="102" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#e3513b">4,105</text>
   <text x="36" y="119" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.4" fill="#5b4a4f">CONTRIBUTIONS (12M)</text>
 
   <text x="242" y="102" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#161012">33</text>
@@ -18,10 +18,10 @@
 
   <line x1="36" y1="134" x2="424" y2="134" stroke="#d9cfbd" stroke-width="1"/>
 
-  <text x="36" y="174" font-family="Georgia, 'Times New Roman', serif" font-size="32" fill="#e2725b">16</text>
+  <text x="36" y="174" font-family="Georgia, 'Times New Roman', serif" font-size="32" fill="#e2725b">18</text>
   <text x="36" y="191" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.4" fill="#5b4a4f">PULL REQUESTS</text>
 
-  <text x="242" y="172" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#161012">1 merged · 3 open</text>
+  <text x="242" y="172" font-family="Georgia, 'Times New Roman', serif" font-size="22" fill="#161012">1 merged · 5 open</text>
   <text x="242" y="191" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" letter-spacing="1.4" fill="#5b4a4f">UPSTREAM OSS PRs</text>
 
   <!-- Right Panel: Language Mix -->
